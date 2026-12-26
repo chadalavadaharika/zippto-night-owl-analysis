@@ -1,0 +1,204 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 6 /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 6 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 1394 >>
+stream
+BT /F2 15 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 785 Tm (Zippto Night Owl | Decision report) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 763 Tm (Decision: Pause broad free night delivery. Test targeted fees, minimum baskets and) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 749 Tm (store schedules in a limited pilot.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 728 Tm (1. Night contribution is INR -24.36 per order versus INR 94.88 by day. Total night) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 714 Tm (contribution is INR -714,893.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 693 Tm (2. Free delivery lifts night frequency by 14.9%, while reducing margin per assigned) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 679 Tm (user by INR 19.43.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 658 Tm (3. Hyderabad is weakest at INR -54.67 per night order. Weekly frequency lift fades) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 644 Tm (toward zero by week 8.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 623 Tm (Risks: Fixed costs may be avoidable only at store level. Daytime substitution and) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 609 Tm (longer-term retention could change the decision. Test total-user margin and retention) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 595 Tm (in a longer holdout.) Tj ET
+BT /F1 8 Tf 1 0 0 1 44 25 Tm (Zippto Night Owl | 1) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 6 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 1074 >>
+stream
+BT /F2 15 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 785 Tm (Data quality) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 763 Tm (Raw rows: 340,249. Input.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 742 Tm (UTC raw rows: 102,224. Convert to IST.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 721 Tm (Duplicate IDs: 3,702. Keep first.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 700 Tm (After deduplication: 336,547. Unique IDs.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 679 Tm (Test rows: 900. Exclude.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 658 Tm (City labels changed: 100,969. Normalize aliases.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 637 Tm (Refund rows: 10,005. Link negative rows to original ID.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 616 Tm (Cancelled rows: 8,661. Exclude.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 595 Tm (Unmatched refund IDs: 0. Check linkage.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 574 Tm (Delivered orders: 316,981. Final population.) Tj ET
+BT /F1 8 Tf 1 0 0 1 44 25 Tm (Zippto Night Owl | 2) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 6 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 1432 >>
+stream
+BT /F2 15 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 785 Tm (Unit economics) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 763 Tm (Night is 00:00 to 04:00 exclusive IST. Launch is 28 September 2026. Refunds are) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 749 Tm (attributed to original orders.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 728 Tm (Net revenue = 22% x \(GMV - discount - refund\) + delivery fee. Contribution subtracts) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 714 Tm (hourly rider cost, packaging and night store cost.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 693 Tm (Each enabled store costs INR 2,300 per night. Allocate occupied store-night cost to) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 679 Tm (its orders and idle costs across the city night orders.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 658 Tm (Night: 29,343 orders. Net revenue INR 3,253,202; rider INR 1,701,894; packaging INR) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 644 Tm (205,401; store INR 2,060,800; margin INR -714,893.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 623 Tm (City night margin per order: Hyderabad INR -54.67, Gurugram INR -53.49, Mumbai INR) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 609 Tm (-12.34, Bengaluru INR -4.69) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 588 Tm (Hourly city detail is in results/unit_economics.csv.) Tj ET
+BT /F1 8 Tf 1 0 0 1 44 25 Tm (Zippto Night Owl | 3) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 6 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 2294 >>
+stream
+BT /F2 15 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 785 Tm (Experiment | Intention to treat) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 763 Tm (Assigned: {'free_delivery': 21098, 'control': 20902}. Sample-ratio p=0.339; city) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 749 Tm (balance p=0.492; pre-period orders p=0.826.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 728 Tm (Include all assigned users, including zero-order users. Confidence intervals use 1,000) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 714 Tm (user bootstrap resamples within each arm. Ratio metrics use arm totals.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 693 Tm (any_order_conversion: free 0.895, control 0.895, difference 0.000, 95% CI -0.006 to) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 679 Tm (0.006, approximate bootstrap p 0.906.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 658 Tm (night_conversion: free 0.215, control 0.212, difference 0.004, 95% CI -0.004 to 0.011,) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 644 Tm (approximate bootstrap p 0.356.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 623 Tm (night_orders_per_user: free 0.747, control 0.650, difference 0.097, 95% CI 0.068 to) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 609 Tm (0.126, approximate bootstrap p 0.000.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 588 Tm (night_aov: free 475.536, control 474.543, difference 0.993, 95% CI -3.829 to 6.399,) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 574 Tm (approximate bootstrap p 0.722.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 553 Tm (night_margin_per_user: free -26.690, control -7.262, difference -19.428, 95% CI) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 539 Tm (-20.859 to -18.024, approximate bootstrap p 0.000.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 518 Tm (night_margin_per_order: free -35.743, control -11.170, difference -24.573, 95% CI) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 504 Tm (-26.153 to -22.990, approximate bootstrap p 0.000.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 483 Tm (Week 8 minus week 1 treatment effect: -0.0291 orders/user, 95% CI -0.0371 to -0.0210.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 469 Tm (Exploratory Welch p=1.69e-12.) Tj ET
+BT /F1 8 Tf 1 0 0 1 44 25 Tm (Zippto Night Owl | 4) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 6 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 5036 >>
+stream
+BT /F2 15 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 785 Tm (Answer table | Questions, results and SQL) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 763 Tm (1. Delivered orders - [{"delivered_orders": 316981}]) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 742 Tm (SELECT COUNT\(*\) AS delivered_orders FROM orders) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 721 Tm (2. Net GMV by city - [{"city": "Bengaluru", "net_gmv": 32123771.74}, {"city":) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 707 Tm ("Mumbai", "net_gmv": 29164027.49}, {"city": "Gurugram", "net_gmv": 17017372.66},) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 693 Tm ({"city": "Hyderabad", "net_gmv": 16815852.52}]) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 672 Tm (SELECT city,ROUND\(SUM\(net_gmv\),2\) AS net_gmv FROM orders WHERE since=1 GROUP BY city ORDER BY) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 658 Tm (net_gmv DESC) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 637 Tm (3. Night share - [{"night_pct": 16.8904}]) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 616 Tm (SELECT ROUND\(100.0*SUM\(band='night'\)/COUNT\(*\),4\) AS night_pct FROM orders WHERE since=1) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 595 Tm (4. AOV - [{"band": "day", "aov": 575.3}, {"band": "night", "aov": 475.08}]) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 574 Tm (SELECT band,ROUND\(AVG\(gmv\),2\) AS aov FROM orders WHERE since=1 GROUP BY band) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 553 Tm (5. On time - [{"band": "day", "ontime_pct": 66.584}, {"band": "night", "ontime_pct":) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 539 Tm (80.3122}]) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 518 Tm (SELECT band,ROUND\(100.0*AVG\(ontime\),4\) AS ontime_pct FROM orders WHERE since=1 GROUP BY band) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 497 Tm (6. Margin per order - [{"band": "day", "margin_per_order": 94.88}, {"band": "night",) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 483 Tm ("margin_per_order": -24.36}]) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 462 Tm (SELECT band,ROUND\(AVG\(margin\),2\) AS margin_per_order FROM orders WHERE since=1 GROUP BY band) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 441 Tm (7. Worst city - [{"city": "Hyderabad", "margin_per_night_order": -54.67}]) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 420 Tm (SELECT city,ROUND\(AVG\(margin\),2\) AS margin_per_night_order FROM orders WHERE since=1 AND) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 406 Tm (band='night' GROUP BY city ORDER BY AVG\(margin\) LIMIT 1) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 385 Tm (8. Night repeat - [{"repeat_pct": 85.7159}]) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 364 Tm (WITH n AS \(SELECT customer_id,COUNT\(*\) cnt FROM orders WHERE since=1 AND band='night' GROUP BY) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 350 Tm (customer_id\) SELECT ROUND\(100.0*AVG\(cnt>=2\),4\) AS repeat_pct FROM n) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 329 Tm (9. Refund rate - [{"band": "day", "refund_pct": 1.8104}, {"band": "night",) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 315 Tm ("refund_pct": 2.7188}]) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 294 Tm (SELECT band,ROUND\(100.0*SUM\(refund\)/SUM\(gmv\),4\) AS refund_pct FROM orders WHERE since=1 GROUP BY) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 280 Tm (band) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 259 Tm (10. Duplicates - [{"duplicate_rows": 3702}]) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 238 Tm (SELECT rows AS duplicate_rows FROM quality WHERE issue='Duplicate IDs') Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 217 Tm (11. UTC raw rows - [{"utc_rows": 102224}]) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 196 Tm (SELECT rows AS utc_rows FROM quality WHERE issue='UTC raw rows') Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 175 Tm (12. Experiment lift - [{"free_rate": 0.7467058489, "control_rate": 0.6501291742,) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 161 Tm ("lift_pct": 14.855}]) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 140 Tm (WITH n AS \(SELECT customer_id,COUNT\(*\) cnt FROM orders WHERE since=1 AND band='night' GROUP BY) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 126 Tm (customer_id\), g AS \(SELECT a.experiment_group,1.0*SUM\(COALESCE\(n.cnt,0\)\)/COUNT\(*\) rate FROM) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 112 Tm (assignments a LEFT JOIN n ON a.customer_id=n.customer_id GROUP BY a.experiment_group\) SELECT) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 98 Tm (\(SELECT rate FROM g WHERE experiment_group='free_delivery'\) free_rate,\(SELECT rate FROM g WHERE) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 84 Tm (experiment_group='control'\) control_rate,ROUND\(100.0*\(\(SELECT rate FROM g WHERE) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 70 Tm (experiment_group='free_delivery'\)/\(SELECT rate FROM g WHERE experiment_group='control'\)-1\),4\)) Tj ET
+BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 56 Tm (lift_pct) Tj ET
+BT /F1 8 Tf 1 0 0 1 44 25 Tm (Zippto Night Owl | 5) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 6 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 1281 >>
+stream
+BT /F2 15 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 785 Tm (AI judgment and limitations) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 763 Tm (AI helped draft cleaning, SQL and dashboard code. Checks include row reconciliation,) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 749 Tm (refund linkage, fixed cost reconciliation and assignment balance.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 728 Tm (An early implementation assumed delivered_minutes was numeric. Mixed strings caused a) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 714 Tm (comparison error. Explicit numeric conversion corrected it.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 693 Tm (Refunds reverse goods margin at 22%. Delivery fee reversals and refund handling costs) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 679 Tm (are not specified. Margin intervals condition on fixed-cost allocation and omit) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 665 Tm (shared-store interference.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 644 Tm (Randomisation checks cannot prove absence of bias. Eight weeks may not capture) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 630 Tm (longer-term retention. Repeat rates have unequal observation time.) Tj ET
+BT /F1 8 Tf 1 0 0 1 44 25 Tm (Zippto Night Owl | 6) Tj ET
+endstream
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000149 00000 n 
+0000000219 00000 n 
+0000000294 00000 n 
+0000000364 00000 n 
+0000000432 00000 n 
+0000000578 00000 n 
+0000002024 00000 n 
+0000002171 00000 n 
+0000003298 00000 n 
+0000003446 00000 n 
+0000004931 00000 n 
+0000005079 00000 n 
+0000007426 00000 n 
+0000007574 00000 n 
+0000012663 00000 n 
+0000012811 00000 n 
+trailer
+<< /Size 19 /Root 1 0 R >>
+startxref
+14145
+%%EOF
