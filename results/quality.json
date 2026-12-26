@@ -1,0 +1,52 @@
+[
+  {
+    "issue": "Raw rows",
+    "rows": 340249,
+    "fix": "Input"
+  },
+  {
+    "issue": "UTC raw rows",
+    "rows": 102224,
+    "fix": "Convert to IST"
+  },
+  {
+    "issue": "Duplicate IDs",
+    "rows": 3702,
+    "fix": "Keep first"
+  },
+  {
+    "issue": "After deduplication",
+    "rows": 336547,
+    "fix": "Unique IDs"
+  },
+  {
+    "issue": "Test rows",
+    "rows": 900,
+    "fix": "Exclude"
+  },
+  {
+    "issue": "City labels changed",
+    "rows": 100969,
+    "fix": "Normalize aliases"
+  },
+  {
+    "issue": "Refund rows",
+    "rows": 10005,
+    "fix": "Link negative rows to original ID"
+  },
+  {
+    "issue": "Cancelled rows",
+    "rows": 8661,
+    "fix": "Exclude"
+  },
+  {
+    "issue": "Unmatched refund IDs",
+    "rows": 0,
+    "fix": "Check linkage"
+  },
+  {
+    "issue": "Delivered orders",
+    "rows": 316981,
+    "fix": "Final population"
+  }
+]
