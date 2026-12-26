@@ -3,7 +3,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Count 6 /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R] >>
+<< /Type /Pages /Count 7 /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R] >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
@@ -111,49 +111,142 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 6 0 R >> >> /Contents 16 0 R >>
 endobj
 16 0 obj
-<< /Length 5036 >>
+<< /Length 9230 >>
 stream
 BT /F2 15 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 785 Tm (Answer table | Questions, results and SQL) Tj ET
-BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 763 Tm (1. Delivered orders - [{"delivered_orders": 316981}]) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 742 Tm (SELECT COUNT\(*\) AS delivered_orders FROM orders) Tj ET
-BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 721 Tm (2. Net GMV by city - [{"city": "Bengaluru", "net_gmv": 32123771.74}, {"city":) Tj ET
-BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 707 Tm ("Mumbai", "net_gmv": 29164027.49}, {"city": "Gurugram", "net_gmv": 17017372.66},) Tj ET
-BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 693 Tm ({"city": "Hyderabad", "net_gmv": 16815852.52}]) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 672 Tm (SELECT city,ROUND\(SUM\(net_gmv\),2\) AS net_gmv FROM orders WHERE since=1 GROUP BY city ORDER BY) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 658 Tm (net_gmv DESC) Tj ET
-BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 637 Tm (3. Night share - [{"night_pct": 16.8904}]) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 616 Tm (SELECT ROUND\(100.0*SUM\(band='night'\)/COUNT\(*\),4\) AS night_pct FROM orders WHERE since=1) Tj ET
-BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 595 Tm (4. AOV - [{"band": "day", "aov": 575.3}, {"band": "night", "aov": 475.08}]) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 574 Tm (SELECT band,ROUND\(AVG\(gmv\),2\) AS aov FROM orders WHERE since=1 GROUP BY band) Tj ET
-BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 553 Tm (5. On time - [{"band": "day", "ontime_pct": 66.584}, {"band": "night", "ontime_pct":) Tj ET
-BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 539 Tm (80.3122}]) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 518 Tm (SELECT band,ROUND\(100.0*AVG\(ontime\),4\) AS ontime_pct FROM orders WHERE since=1 GROUP BY band) Tj ET
-BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 497 Tm (6. Margin per order - [{"band": "day", "margin_per_order": 94.88}, {"band": "night",) Tj ET
-BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 483 Tm ("margin_per_order": -24.36}]) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 462 Tm (SELECT band,ROUND\(AVG\(margin\),2\) AS margin_per_order FROM orders WHERE since=1 GROUP BY band) Tj ET
-BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 441 Tm (7. Worst city - [{"city": "Hyderabad", "margin_per_night_order": -54.67}]) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 420 Tm (SELECT city,ROUND\(AVG\(margin\),2\) AS margin_per_night_order FROM orders WHERE since=1 AND) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 406 Tm (band='night' GROUP BY city ORDER BY AVG\(margin\) LIMIT 1) Tj ET
-BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 385 Tm (8. Night repeat - [{"repeat_pct": 85.7159}]) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 364 Tm (WITH n AS \(SELECT customer_id,COUNT\(*\) cnt FROM orders WHERE since=1 AND band='night' GROUP BY) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 350 Tm (customer_id\) SELECT ROUND\(100.0*AVG\(cnt>=2\),4\) AS repeat_pct FROM n) Tj ET
-BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 329 Tm (9. Refund rate - [{"band": "day", "refund_pct": 1.8104}, {"band": "night",) Tj ET
-BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 315 Tm ("refund_pct": 2.7188}]) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 294 Tm (SELECT band,ROUND\(100.0*SUM\(refund\)/SUM\(gmv\),4\) AS refund_pct FROM orders WHERE since=1 GROUP BY) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 280 Tm (band) Tj ET
-BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 259 Tm (10. Duplicates - [{"duplicate_rows": 3702}]) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 238 Tm (SELECT rows AS duplicate_rows FROM quality WHERE issue='Duplicate IDs') Tj ET
-BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 217 Tm (11. UTC raw rows - [{"utc_rows": 102224}]) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 196 Tm (SELECT rows AS utc_rows FROM quality WHERE issue='UTC raw rows') Tj ET
-BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 175 Tm (12. Experiment lift - [{"free_rate": 0.7467058489, "control_rate": 0.6501291742,) Tj ET
-BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 161 Tm ("lift_pct": 14.855}]) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 140 Tm (WITH n AS \(SELECT customer_id,COUNT\(*\) cnt FROM orders WHERE since=1 AND band='night' GROUP BY) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 126 Tm (customer_id\), g AS \(SELECT a.experiment_group,1.0*SUM\(COALESCE\(n.cnt,0\)\)/COUNT\(*\) rate FROM) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 112 Tm (assignments a LEFT JOIN n ON a.customer_id=n.customer_id GROUP BY a.experiment_group\) SELECT) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 98 Tm (\(SELECT rate FROM g WHERE experiment_group='free_delivery'\) free_rate,\(SELECT rate FROM g WHERE) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 84 Tm (experiment_group='control'\) control_rate,ROUND\(100.0*\(\(SELECT rate FROM g WHERE) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 70 Tm (experiment_group='free_delivery'\)/\(SELECT rate FROM g WHERE experiment_group='control'\)-1\),4\)) Tj ET
-BT /F3 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 56 Tm (lift_pct) Tj ET
+0.87 0.93 0.93 rg 44 746 507 20 re f
+BT /F2 9 Tf 0.12 0.2 0.25 rg 1 0 0 1 48 753 Tm (Q) Tj ET
+BT /F2 9 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 753 Tm (Answer) Tj ET
+BT /F2 9 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 753 Tm (SQL query) Tj ET
+0.65 0.72 0.74 RG 0.5 w 44 701 507 42 re S
+70 701 m 70 743 l S
+237 701 m 237 743 l S
+BT /F2 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 48 731 Tm (1) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 731 Tm (Delivered orders) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 721 Tm ([{"delivered_orders":) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 711 Tm (316981}]) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 731 Tm (SELECT COUNT\(*\) AS delivered_orders FROM orders) Tj ET
+0.65 0.72 0.74 RG 0.5 w 44 599 507 102 re S
+70 599 m 70 701 l S
+237 599 m 237 701 l S
+BT /F2 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 48 689 Tm (2) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 689 Tm (Net GMV by city) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 679 Tm ([{"city": "Bengaluru",) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 669 Tm ("net_gmv": 32123771.74},) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 659 Tm ({"city": "Mumbai",) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 649 Tm ("net_gmv": 29164027.49},) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 639 Tm ({"city": "Gurugram",) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 629 Tm ("net_gmv": 17017372.66},) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 619 Tm ({"city": "Hyderabad",) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 609 Tm ("net_gmv": 16815852.52}]) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 689 Tm (SELECT city,ROUND\(SUM\(net_gmv\),2\) AS net_gmv FROM orders WHERE) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 679 Tm (since=1 GROUP BY city ORDER BY net_gmv DESC) Tj ET
+0.65 0.72 0.74 RG 0.5 w 44 567 507 32 re S
+70 567 m 70 599 l S
+237 567 m 237 599 l S
+BT /F2 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 48 587 Tm (3) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 587 Tm (Night share) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 577 Tm ([{"night_pct": 16.8904}]) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 587 Tm (SELECT ROUND\(100.0*SUM\(band='night'\)/COUNT\(*\),4\) AS night_pct FROM) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 577 Tm (orders WHERE since=1) Tj ET
+0.65 0.72 0.74 RG 0.5 w 44 515 507 52 re S
+70 515 m 70 567 l S
+237 515 m 237 567 l S
+BT /F2 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 48 555 Tm (4) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 555 Tm (AOV) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 545 Tm ([{"band": "day", "aov":) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 535 Tm (575.3}, {"band": "night",) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 525 Tm ("aov": 475.08}]) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 555 Tm (SELECT band,ROUND\(AVG\(gmv\),2\) AS aov FROM orders WHERE since=1 GROUP) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 545 Tm (BY band) Tj ET
+0.65 0.72 0.74 RG 0.5 w 44 453 507 62 re S
+70 453 m 70 515 l S
+237 453 m 237 515 l S
+BT /F2 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 48 503 Tm (5) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 503 Tm (On time) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 493 Tm ([{"band": "day",) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 483 Tm ("ontime_pct": 66.584},) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 473 Tm ({"band": "night",) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 463 Tm ("ontime_pct": 80.3122}]) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 503 Tm (SELECT band,ROUND\(100.0*AVG\(ontime\),4\) AS ontime_pct FROM orders) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 493 Tm (WHERE since=1 GROUP BY band) Tj ET
+0.65 0.72 0.74 RG 0.5 w 44 381 507 72 re S
+70 381 m 70 453 l S
+237 381 m 237 453 l S
+BT /F2 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 48 441 Tm (6) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 441 Tm (Margin per order) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 431 Tm ([{"band": "day",) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 421 Tm ("margin_per_order":) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 411 Tm (94.88}, {"band": "night",) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 401 Tm ("margin_per_order":) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 391 Tm (-24.36}]) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 441 Tm (SELECT band,ROUND\(AVG\(margin\),2\) AS margin_per_order FROM orders) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 431 Tm (WHERE since=1 GROUP BY band) Tj ET
+0.65 0.72 0.74 RG 0.5 w 44 329 507 52 re S
+70 329 m 70 381 l S
+237 329 m 237 381 l S
+BT /F2 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 48 369 Tm (7) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 369 Tm (Worst city) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 359 Tm ([{"city": "Hyderabad",) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 349 Tm ("margin_per_night_order":) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 339 Tm (-54.67}]) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 369 Tm (SELECT city,ROUND\(AVG\(margin\),2\) AS margin_per_night_order FROM) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 359 Tm (orders WHERE since=1 AND band='night' GROUP BY city ORDER BY) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 349 Tm (AVG\(margin\) LIMIT 1) Tj ET
+0.65 0.72 0.74 RG 0.5 w 44 287 507 42 re S
+70 287 m 70 329 l S
+237 287 m 237 329 l S
+BT /F2 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 48 317 Tm (8) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 317 Tm (Night repeat) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 307 Tm ([{"repeat_pct": 85.7159}]) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 317 Tm (WITH n AS \(SELECT customer_id,COUNT\(*\) cnt FROM orders WHERE since=1) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 307 Tm (AND band='night' GROUP BY customer_id\) SELECT) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 297 Tm (ROUND\(100.0*AVG\(cnt>=2\),4\) AS repeat_pct FROM n) Tj ET
+0.65 0.72 0.74 RG 0.5 w 44 225 507 62 re S
+70 225 m 70 287 l S
+237 225 m 237 287 l S
+BT /F2 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 48 275 Tm (9) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 275 Tm (Refund rate) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 265 Tm ([{"band": "day",) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 255 Tm ("refund_pct": 1.8104},) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 245 Tm ({"band": "night",) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 235 Tm ("refund_pct": 2.7188}]) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 275 Tm (SELECT band,ROUND\(100.0*SUM\(refund\)/SUM\(gmv\),4\) AS refund_pct FROM) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 265 Tm (orders WHERE since=1 GROUP BY band) Tj ET
+0.65 0.72 0.74 RG 0.5 w 44 193 507 32 re S
+70 193 m 70 225 l S
+237 193 m 237 225 l S
+BT /F2 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 48 213 Tm (10) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 213 Tm (Duplicates) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 203 Tm ([{"duplicate_rows": 3702}]) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 213 Tm (SELECT rows AS duplicate_rows FROM quality WHERE issue='Duplicate) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 203 Tm (IDs') Tj ET
+0.65 0.72 0.74 RG 0.5 w 44 161 507 32 re S
+70 161 m 70 193 l S
+237 161 m 237 193 l S
+BT /F2 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 48 181 Tm (11) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 181 Tm (UTC raw rows) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 171 Tm ([{"utc_rows": 102224}]) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 181 Tm (SELECT rows AS utc_rows FROM quality WHERE issue='UTC raw rows') Tj ET
+0.65 0.72 0.74 RG 0.5 w 44 59 507 102 re S
+70 59 m 70 161 l S
+237 59 m 237 161 l S
+BT /F2 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 48 149 Tm (12) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 149 Tm (Experiment lift) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 139 Tm ([{"free_rate":) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 129 Tm (0.7467058489,) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 119 Tm ("control_rate":) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 109 Tm (0.6501291742, "lift_pct":) Tj ET
+BT /F1 8 Tf 0.12 0.2 0.25 rg 1 0 0 1 74 99 Tm (14.855}]) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 149 Tm (WITH n AS \(SELECT customer_id,COUNT\(*\) cnt FROM orders WHERE since=1) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 139 Tm (AND band='night' GROUP BY customer_id\), g AS \(SELECT) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 129 Tm (a.experiment_group,1.0*SUM\(COALESCE\(n.cnt,0\)\)/COUNT\(*\) rate FROM) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 119 Tm (assignments a LEFT JOIN n ON a.customer_id=n.customer_id GROUP BY) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 109 Tm (a.experiment_group\) SELECT \(SELECT rate FROM g WHERE) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 99 Tm (experiment_group='free_delivery'\) free_rate,\(SELECT rate FROM g) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 89 Tm (WHERE experiment_group='control'\) control_rate,ROUND\(100.0*\(\(SELECT) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 79 Tm (rate FROM g WHERE experiment_group='free_delivery'\)/\(SELECT rate) Tj ET
+BT /F3 7.5 Tf 0.12 0.2 0.25 rg 1 0 0 1 241 69 Tm (FROM g WHERE experiment_group='control'\)-1\),4\) lift_pct) Tj ET
 BT /F1 8 Tf 1 0 0 1 44 25 Tm (Zippto Night Owl | 5) Tj ET
 endstream
 endobj
@@ -176,29 +269,55 @@ BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 630 Tm (longer-term retention. Repeat r
 BT /F1 8 Tf 1 0 0 1 44 25 Tm (Zippto Night Owl | 6) Tj ET
 endstream
 endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 6 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 1774 >>
+stream
+BT /F2 15 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 785 Tm (Bonus | Daytime behaviour and forecast) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 763 Tm (Among customers with any delivered order since launch, night users averaged 3.44 day) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 749 Tm (orders per customer, versus 3.97 for day-only users.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 728 Tm (This comparison is descriptive. Customers choose whether to order at night and may) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 714 Tm (differ in overall activity. It does not establish that night delivery caused more day) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 700 Tm (orders.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 679 Tm (Four-week night demand forecast uses the mean of the last four observed weeks as a) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 665 Tm (flat baseline. It ignores seasonality, promotions and policy changes. No calibrated) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 651 Tm (prediction interval is available.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 630 Tm (Week starting 2026-11-23: 3,570 night orders.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 609 Tm (Week starting 2026-11-30: 3,570 night orders.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 588 Tm (Week starting 2026-12-07: 3,570 night orders.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 567 Tm (Week starting 2026-12-14: 3,570 night orders.) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 546 Tm (City and hour contribution per order are in results/unit_economics.csv. City and) Tj ET
+BT /F1 10 Tf 0.12 0.2 0.25 rg 1 0 0 1 44 532 Tm (time-band totals are in results/city_band_economics.csv.) Tj ET
+BT /F1 8 Tf 1 0 0 1 44 25 Tm (Zippto Night Owl | 7) Tj ET
+endstream
+endobj
 xref
-0 19
+0 21
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000149 00000 n 
-0000000219 00000 n 
-0000000294 00000 n 
-0000000364 00000 n 
-0000000432 00000 n 
-0000000578 00000 n 
-0000002024 00000 n 
-0000002171 00000 n 
-0000003298 00000 n 
-0000003446 00000 n 
-0000004931 00000 n 
-0000005079 00000 n 
-0000007426 00000 n 
-0000007574 00000 n 
-0000012663 00000 n 
-0000012811 00000 n 
+0000000156 00000 n 
+0000000226 00000 n 
+0000000301 00000 n 
+0000000371 00000 n 
+0000000439 00000 n 
+0000000585 00000 n 
+0000002031 00000 n 
+0000002178 00000 n 
+0000003305 00000 n 
+0000003453 00000 n 
+0000004938 00000 n 
+0000005086 00000 n 
+0000007433 00000 n 
+0000007581 00000 n 
+0000016864 00000 n 
+0000017012 00000 n 
+0000018346 00000 n 
+0000018494 00000 n 
 trailer
-<< /Size 19 /Root 1 0 R >>
+<< /Size 21 /Root 1 0 R >>
 startxref
-14145
+20321
 %%EOF

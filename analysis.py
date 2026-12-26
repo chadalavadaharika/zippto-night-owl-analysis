@@ -79,7 +79,18 @@ def main(data):
     (out/'quality.json').write_text(json.dumps(audit,indent=2))
     grid.to_csv(out/'store_nights.csv',index=False)
     post=d.loc[d.since.eq(1)].copy()
-    post.groupby(['city','hour','band']).agg(orders=('gmv','size'),gmv=('gmv','sum'),net_revenue=('net_revenue','sum'),rider_cost=('rider_cost','sum'),packaging=('packaging','sum'),store_cost=('store_cost','sum'),margin=('margin','sum')).reset_index().to_csv(out/'unit_economics.csv',index=False)
+    economics=post.groupby(['city','hour','band']).agg(orders=('gmv','size'),gmv=('gmv','sum'),net_revenue=('net_revenue','sum'),rider_cost=('rider_cost','sum'),packaging=('packaging','sum'),store_cost=('store_cost','sum'),margin=('margin','sum')).reset_index()
+    economics['margin_per_order']=economics.margin/economics.orders
+    economics.to_csv(out/'unit_economics.csv',index=False)
+    post.groupby(['city','band']).agg(orders=('gmv','size'),net_revenue=('net_revenue','sum'),rider_cost=('rider_cost','sum'),packaging=('packaging','sum'),store_cost=('store_cost','sum'),margin=('margin','sum')).assign(margin_per_order=lambda x:x.margin/x.orders).reset_index().to_csv(out/'city_band_economics.csv',index=False)
+    # Descriptive comparison among customers with at least one delivered order.
+    behavior=post.groupby('customer_id').agg(night_orders=('band',lambda s:int(s.eq('night').sum())),day_orders=('band',lambda s:int(s.eq('day').sum())))
+    behavior['night_user']=behavior.night_orders.gt(0)
+    behavior.groupby('night_user').agg(customers=('day_orders','size'),day_orders=('day_orders','sum'),day_orders_per_customer=('day_orders','mean')).reset_index().to_csv(out/'bonus_day_behavior.csv',index=False)
+    demand=post.loc[post.band.eq('night')].groupby('week').size().sort_index()
+    baseline=float(demand.tail(4).mean())
+    future=pd.date_range(demand.index.max()+pd.Timedelta(days=7),periods=4,freq='7D')
+    pd.DataFrame({'week':future,'forecast_night_orders':baseline,'method':'last_4_week_mean'}).to_csv(out/'bonus_forecast.csv',index=False)
     p=post.copy(); p['week']=p.week.astype(str); p['hour']=p.hour.astype(str)
     dims=['city','hour','band','week','experiment_group']; cubes=[]
     for mask in itertools.product([False,True],repeat=len(dims)):

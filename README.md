@@ -8,6 +8,10 @@
 - app.py: Streamlit dashboard
 - dashboard_cube.csv.gz: aggregated dashboard data without customer IDs
 - results/: audit, economics and experiment outputs
+- results/unit_economics.csv: city and hour costs with margin per order
+- results/city_band_economics.csv: city and time-band economics
+- results/bonus_day_behavior.csv: descriptive day-order comparison
+- results/bonus_forecast.csv: four-week flat forecast from the last four weeks
 
 ## Run locally
 In PowerShell, from this folder:

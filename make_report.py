@@ -80,9 +80,30 @@ for k,v in e.items():
 nov=exp['novelty']
 pdf.para(f"Week 8 minus week 1 treatment effect: {nov['change_in_treatment_effect']:.4f} orders/user, 95% CI {nov['ci95'][0]:.4f} to {nov['ci95'][1]:.4f}. Exploratory Welch p={nov['welch_p']:.3g}.")
 pdf.page(); pdf.heading('Answer table | Questions, results and SQL')
+def celltext(s,x,y,size,font='F1'):
+    pdf.ops.append(f'BT /{font} {size} Tf 0.12 0.2 0.25 rg 1 0 0 1 {x} {y} Tm ({esc(s)}) Tj ET')
+def table_header():
+    pdf.ops.append(f'0.87 0.93 0.93 rg 44 {pdf.y-17} 507 20 re f')
+    for label,x in [('Q',48),('Answer',74),('SQL query',241)]:
+        celltext(label,x,pdf.y-10,9,'F2')
+    pdf.y-=20
+table_header()
 for a in ans:
-    pdf.para(f"{a['number']}. {a['question']} - {json.dumps(a['answer'])}")
-    pdf.para(a['sql'],True)
+    answer=a['question']+'\n'+json.dumps(a['answer'],ensure_ascii=False)
+    left=[]
+    for paragraph in answer.splitlines():
+        left.extend(textwrap.wrap(ascii_text(paragraph),26,break_long_words=True))
+    right=textwrap.wrap(ascii_text(a['sql']),68,break_long_words=True,break_on_hyphens=False)
+    height=12+10*max(len(left),len(right))
+    if pdf.y-height<55:
+        pdf.page(); pdf.heading('Answer table | Continued'); table_header()
+    top=pdf.y
+    pdf.ops.append(f'0.65 0.72 0.74 RG 0.5 w 44 {top-height} 507 {height} re S')
+    for x in [70,237]: pdf.ops.append(f'{x} {top-height} m {x} {top} l S')
+    celltext(str(a['number']),48,top-12,8,'F2')
+    for i,line in enumerate(left): celltext(line,74,top-12-10*i,8)
+    for i,line in enumerate(right): celltext(line,241,top-12-10*i,7.5,'F3')
+    pdf.y-=height
 pdf.page(); pdf.heading('AI judgment and limitations')
 for p in [
 'AI helped draft cleaning, SQL and dashboard code. Checks include row reconciliation, refund linkage, fixed cost reconciliation and assignment balance.',
@@ -90,5 +111,14 @@ for p in [
 'Refunds reverse goods margin at 22%. Delivery fee reversals and refund handling costs are not specified. Margin intervals condition on fixed-cost allocation and omit shared-store interference.',
 'Randomisation checks cannot prove absence of bias. Eight weeks may not capture longer-term retention. Repeat rates have unequal observation time.'
 ]: pdf.para(p)
+pdf.page(); pdf.heading('Bonus | Daytime behaviour and forecast')
+behavior=pd.read_csv(R/'bonus_day_behavior.csv').set_index('night_user')
+forecast=pd.read_csv(R/'bonus_forecast.csv')
+pdf.para(f"Among customers with any delivered order since launch, night users averaged {behavior.loc[True,'day_orders_per_customer']:.2f} day orders per customer, versus {behavior.loc[False,'day_orders_per_customer']:.2f} for day-only users.")
+pdf.para('This comparison is descriptive. Customers choose whether to order at night and may differ in overall activity. It does not establish that night delivery caused more day orders.')
+pdf.para('Four-week night demand forecast uses the mean of the last four observed weeks as a flat baseline. It ignores seasonality, promotions and policy changes. No calibrated prediction interval is available.')
+for r in forecast.itertuples():
+    pdf.para(f"Week starting {r.week}: {r.forecast_night_orders:,.0f} night orders.")
+pdf.para('City and hour contribution per order are in results/unit_economics.csv. City and time-band totals are in results/city_band_economics.csv.')
 pdf.save(P/'report.pdf')
 c.close()
